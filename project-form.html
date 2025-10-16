@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Login & Registrasi</title>
+    <link rel="stylesheet" href="project-form.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Form Login -->
+        <div class="form-box login">
+            <form action="#">
+                <h1>Masuk</h1>
+                <div class="input-box">
+                    <input type="text" placeholder="Masukan Username" required>
+                    <i class="fa-solid fa-user"></i>
+                </div>
+                <div class="input-box">
+                    <input type="password" placeholder="Masukan Kata Sandi" required>
+                    <i class="fa-solid fa-lock"></i>
+                </div>
+                <div class="forgot-link">
+                    <a href="#">Lupa Kata Sandi?</a>
+                </div>
+                <button type="submit" class="btn">Masuk</button>
+                <p>Atau Masuk Dengan Platform Sosial</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-google"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-github"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+            </form>
+        </div>
+
+        <!-- Form registrasi -->
+         <div class="form-box register">
+            <form action="#">
+                <h1>Daftar</h1>
+                <div class="input-box">
+                    <input type="text" placeholder="Masukan Username" required>
+                    <i class="fa-solid fa-user"></i>
+                </div>
+                <div class="input-box">
+                    <input type="email" placeholder="Masukan Email" required>
+                    <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div class="input-box">
+                    <input type="password" placeholder="Masukan Kata Sandi" required>
+                    <i class="fa-solid fa-lock"></i>
+                </div>
+                <button type="submit" class="btn">Daftar</button>
+                <p>Atau Daftar Dengan Platform Sosial</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-google"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-github"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+            </form>
+         </div>
+
+        <!-- Pindah Kotak -->
+        <div class="toggle-box">
+            <!-- Pindah kota kiri -->
+            <div class="toggle-panel toggle-left">
+                <h1>Halo, Selamat Datang</h1>
+                <p>Tidak Memiliki Akun?</p>
+                <button class="btn register-btn">Registrasi</button>
+            </div>
+
+            <!-- Pindah Kotak kanan -->
+            <div class="toggle-panel toggle-right">
+                <h1>Selamat Datang Kembali!</h1>
+                <p>Sudah Punya Akun?</p>
+                <button class="btn login-btn">Login</button>
+            </div>
+        </div>
+    </div>
+</body>
+    <script src="project-form.js"></script>
+</html>
